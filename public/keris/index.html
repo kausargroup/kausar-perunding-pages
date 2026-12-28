@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamad Keris | Perunding Pewarisan Berdaftar - Kausar Group</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind Custom Brand Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            amanah: '#0033C4',
+            navyDeep: '#050C40',
+            kausarYellow: '#F5C400',
+            barakahGreen: '#00B12B',
+            barakahHover: '#009424',
+            bgLight: '#F4F6FA',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-bgLight text-slate-900 font-sans antialiased overflow-x-hidden">
+
+  <!-- Hero Section (Deep Royal Navy to Amanah Blue Gradient) -->
+  <div class="bg-gradient-to-br from-navyDeep via-[#061A6E] to-amanah text-white pb-24 sm:pb-28 relative overflow-hidden">
+    <!-- Subtle Decorative Background Glow -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-amanah/30 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 -left-24 w-80 h-80 bg-barakahGreen/15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-5 sm:px-6 relative z-10">
+      <!-- Header / Navigation -->
+      <header class="py-5 flex items-center justify-between">
+        <a href="#utama" class="flex items-center">
+          <!-- Official Transparent Logo from Kausar Assets -->
+          <img
+            src="https://assets.kausargroup.my/template-assets/kg-logo.png"
+            alt="Logo Kausar Group"
+            class="h-12 sm:h-14 w-auto object-contain bg-transparent"
+            onerror="this.onerror=null; this.src='https://placehold.co/180x60/050C40/FFFFFF?text=Kausar+Group';"
+          >
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-200">
+          <a href="#utama" class="text-white border-b-2 border-barakahGreen pb-1">Utama</a>
+          <a href="#kaedah" class="hover:text-white transition">Kaedah F.A.S.T</a>
+          <a href="#perkhidmatan" class="hover:text-white transition">Perkhidmatan</a>
+          <a href="#testimoni" class="hover:text-white transition">Testimoni</a>
+          <a href="#hubungi" class="bg-barakahGreen hover:bg-barakahHover text-white px-5 py-2.5 rounded-full transition shadow-lg shadow-barakahGreen/20">Hubungi</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg bg-white/10 hover:bg-white/20 transition" aria-label="Buka menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </header>
+
+      <!-- Mobile Navigation Dropdown -->
+      <div id="mobile-menu" class="hidden md:hidden bg-navyDeep/95 backdrop-blur-md border border-white/10 rounded-2xl p-4 mb-6 space-y-3 text-sm font-semibold">
+        <a href="#utama" class="block py-2 px-3 rounded-lg bg-white/10 text-white">Utama</a>
+        <a href="#kaedah" class="block py-2 px-3 rounded-lg text-slate-200 hover:bg-white/10">Kaedah F.A.S.T</a>
+        <a href="#perkhidmatan" class="block py-2 px-3 rounded-lg text-slate-200 hover:bg-white/10">Perkhidmatan</a>
+        <a href="#testimoni" class="block py-2 px-3 rounded-lg text-slate-200 hover:bg-white/10">Testimoni</a>
+        <a href="https://wa.me/6019927163233?text=Hai%20Mohamad%20Keris%2C%20saya%20berminat%20untuk%20tahu%20lebih%20lanjut." target="_blank" rel="noopener noreferrer" class="block py-2.5 px-3 text-center rounded-full bg-barakahGreen text-white">Tanya Konsultan</a>
+      </div>
+
+      <!-- Hero Grid Content -->
+      <section id="utama" class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center pt-6 lg:pt-12">
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <!-- Updated Badge Layout: AGENSI No. 1 PERWARISAN HARTA ISLAM -->
+          <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 px-4 py-1.5 rounded-full text-xs font-bold tracking-wider uppercase mb-5">
+            <span>AGENSI</span>
+            <span class="bg-kausarYellow text-navyDeep px-2 py-0.5 rounded-full font-extrabold text-[11px]">No. 1</span>
+            <span>PERWARISAN HARTA ISLAM</span>
+          </div>
+
+          <h1 class="font-extrabold tracking-tight leading-tight mb-4">
+            <span class="block text-base sm:text-lg font-semibold text-kausarYellow mb-2">Perunding Pewarisan Berdaftar</span>
+            <span class="block text-4xl sm:text-5xl lg:text-6xl">Mohamad Keris</span>
+          </h1>
+
+          <p class="text-sm font-medium text-slate-300 mb-4">
+            Rakan Strategik Penerima Anugerah Terbanyak Wasiyyah
+          </p>
+
+          <p class="text-slate-200 text-sm sm:text-base max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+            Perunding berdaftar <em>Wasiyyah Shoppe Berhad</em> melalui Agensi Korporat Terbaik iaitu <em>Kausar Group</em>, sedia membantu anda merancang dan melindungi masa depan keluarga tercinta dengan solusi pewarisan patuh Syariah.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3.5">
+            <a href="https://wa.me/6019927163233?text=Hai%20Mohamad%20Keris%2C%20saya%20berminat%20untuk%20tahu%20lebih%20lanjut." target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 bg-barakahGreen hover:bg-barakahHover text-white font-bold text-sm px-7 py-3.5 rounded-full transition transform hover:-translate-y-0.5 shadow-lg shadow-barakahGreen/30">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-2.99s.75-2.12 1.01-2.41c.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/></svg>
+              Tanya Konsultan
+            </a>
+            <a href="#perkhidmatan" class="inline-flex items-center gap-2 border border-white/40 hover:bg-white/10 text-white font-semibold text-sm px-6 py-3.5 rounded-full transition">
+              Hibah · Wasiat · Pusaka
+            </a>
+          </div>
+        </div>
+
+        <!-- Consultant Portrait Frame -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-sm rounded-3xl overflow-hidden bg-gradient-to-b from-amanah/80 to-navyDeep border border-white/15 shadow-2xl">
+            <img src="https://assets.kausargroup.my/agents/keris.jpg?v=1798471158510"
+                 alt="Mohamad Keris"
+                 loading="eager"
+                 decoding="async"
+
+                 class="w-full h-auto object-cover block"
+                 onerror="this.onerror=null;this.src='https://placehold.co/600x680/050C40/FFFFFF?text=Foto+Perunding';">
+            <!-- Brand Color Bottom Accent Bar -->
+            <div class="h-1.5 w-full bg-gradient-to-r from-kausarYellow via-barakahGreen to-amanah"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Floating Stats Banner -->
+  <div class="max-w-5xl mx-auto px-5 sm:px-6 -mt-14 relative z-20">
+    <div class="bg-gradient-to-r from-navyDeep via-amanah to-navyDeep text-white rounded-2xl p-6 sm:p-8 shadow-xl shadow-navyDeep/20 grid grid-cols-2 md:grid-cols-4 gap-6 text-center border border-white/10">
+      <div>
+        <div class="text-2xl sm:text-3xl font-extrabold text-kausarYellow">69</div>
+        <div class="text-xs text-slate-200 mt-1">Anugerah Diterima</div>
+      </div>
+      <div>
+        <div class="text-2xl sm:text-3xl font-extrabold text-kausarYellow">5</div>
+        <div class="text-xs text-slate-200 mt-1">Agensi Bernaung</div>
+      </div>
+      <div>
+        <div class="text-2xl sm:text-3xl font-extrabold text-kausarYellow">RM8 BIL</div>
+        <div class="text-xs text-slate-200 mt-1">Ringgit Harta Diuruskan</div>
+      </div>
+      <div>
+        <div class="text-2xl sm:text-3xl font-extrabold text-kausarYellow">2,500+</div>
+        <div class="text-xs text-slate-200 mt-1">Perunding Terlatih</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- F.A.S.T Methodology Section -->
+  <section id="kaedah" class="py-20 max-w-6xl mx-auto px-5 sm:px-6">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="inline-block border border-slate-300 text-amanah text-[11px] font-bold tracking-widest uppercase px-4 py-1.5 rounded-full mb-4 bg-white">
+        Kaedah Kami
+      </span>
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-navyDeep mb-3">
+        Legasi Terpelihara, Keluarga Kekal Harmoni.
+      </h2>
+      <p class="text-slate-600 text-sm sm:text-base">
+        Tiada solusi tanpa diagnosis — kaedah rundingan profesional menggunakan proses <strong>F.A.S.T</strong> bagi memastikan harta diwariskan secara patuh syariah, perundangan dan harmoni.
+      </p>
+    </div>
+
+    <!-- Added Solution Description Just Above F.A.S.T Boxes -->
+    <div class="text-center max-w-3xl mx-auto mb-10 bg-white border border-slate-200/80 rounded-2xl p-6 shadow-sm">
+      <h3 class="text-xl sm:text-2xl font-extrabold text-navyDeep mb-2">
+        Proses Rundingan F.A.S.T
+      </h3>
+      <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+        Tiada solusi tanpa diagnosis. F.A.S.T merupakan kaedah rundingan profesional untuk membantu anda merancang pewarisan harta secara sistematik, patuh syarak dan selaras dengan perundangan.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- F -->
+      <div class="bg-white rounded-2xl p-6 shadow-sm border-t-4 border-amanah hover:-translate-y-1 transition duration-200">
+        <div class="w-12 h-12 rounded-xl bg-navyDeep text-kausarYellow font-extrabold text-xl flex items-center justify-center mb-5">F</div>
+        <h3 class="font-bold text-lg text-navyDeep mb-2">Analisis Faraid</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">Mengenal pasti bakal waris dan hak pembahagian faraid berdasarkan situasi keluarga anda.</p>
+      </div>
+      <!-- A -->
+      <div class="bg-white rounded-2xl p-6 shadow-sm border-t-4 border-kausarYellow hover:-translate-y-1 transition duration-200">
+        <div class="w-12 h-12 rounded-xl bg-navyDeep text-kausarYellow font-extrabold text-xl flex items-center justify-center mb-5">A</div>
+        <h3 class="font-bold text-lg text-navyDeep mb-2">Analisis Aset</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">Menganalisis jenis aset, status pemilikan dan aspek perundangan yang berkaitan dengan harta anda.</p>
+      </div>
+      <!-- S -->
+      <div class="bg-white rounded-2xl p-6 shadow-sm border-t-4 border-barakahGreen hover:-translate-y-1 transition duration-200">
+        <div class="w-12 h-12 rounded-xl bg-navyDeep text-kausarYellow font-extrabold text-xl flex items-center justify-center mb-5">S</div>
+        <h3 class="font-bold text-lg text-navyDeep mb-2">Solusi</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">Mencadangkan solusi pewarisan yang tepat berdasarkan hasrat, keperluan dan kedudukan harta anda.</p>
+      </div>
+      <!-- T -->
+      <div class="bg-white rounded-2xl p-6 shadow-sm border-t-4 border-navyDeep hover:-translate-y-1 transition duration-200">
+        <div class="w-12 h-12 rounded-xl bg-navyDeep text-kausarYellow font-extrabold text-xl flex items-center justify-center mb-5">T</div>
+        <h3 class="font-bold text-lg text-navyDeep mb-2">Tindakan</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">Membantu anda merealisasikan perancangan pewarisan demi ketenangan jiwa dan keharmonian keluarga tersayang.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section (10 Services - Paged Carousel) -->
+  <section id="perkhidmatan" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-5 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div class="text-center md:text-left max-w-2xl">
+          <span class="inline-block border border-slate-300 text-amanah text-[11px] font-bold tracking-widest uppercase px-4 py-1.5 rounded-full mb-4 bg-bgLight">
+            Hibah · Wasiat · Pusaka
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-navyDeep">
+            Perkhidmatan Saya untuk Anda
+          </h2>
+        </div>
+
+        <!-- Carousel Prev / Next Controls -->
+        <div class="flex items-center justify-center md:justify-end gap-3 shrink-0">
+          <button id="srv-prev" type="button" aria-label="Perkhidmatan sebelumnya"
+                  class="w-11 h-11 rounded-full border border-slate-200 bg-bgLight hover:bg-navyDeep hover:text-white text-navyDeep flex items-center justify-center transition shadow-sm disabled:opacity-40 disabled:cursor-not-allowed">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+          </button>
+          <span id="srv-page-indicator" class="text-xs font-bold text-slate-500 min-w-[64px] text-center">1 / 4</span>
+          <button id="srv-next" type="button" aria-label="Perkhidmatan seterusnya"
+                  class="w-11 h-11 rounded-full border border-slate-200 bg-bgLight hover:bg-navyDeep hover:text-white text-navyDeep flex items-center justify-center transition shadow-sm disabled:opacity-40 disabled:cursor-not-allowed">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Paged Services Grid Container -->
+      <div id="srv-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 transition-opacity duration-300">
+        <!-- Rendered dynamically via JS -->
+      </div>
+
+      <!-- Pagination Dots -->
+      <div id="srv-dots" class="flex justify-center items-center gap-2 mt-8"></div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section (Interactive Carousel) -->
+  <section id="testimoni" class="py-20 max-w-5xl mx-auto px-5 sm:px-6">
+    <div class="text-center max-w-xl mx-auto mb-12">
+      <span class="inline-block border border-slate-300 text-amanah text-[11px] font-bold tracking-widest uppercase px-4 py-1.5 rounded-full mb-4 bg-white">
+        Testimoni
+      </span>
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-navyDeep">
+        Apa Kata Klien Kami
+      </h2>
+    </div>
+
+    <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-md border border-slate-100 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+      <div class="md:col-span-4 flex justify-center">
+        <img id="t-photo" src="https://placehold.co/400x450/061A6E/FFFFFF?text=Liza+Hanim" alt="Liza Hanim" class="w-48 md:w-full rounded-2xl object-cover shadow-sm">
+      </div>
+      <div class="md:col-span-8 text-center md:text-left">
+        <div class="text-barakahGreen text-5xl font-extrabold leading-none mb-2">“</div>
+        <p id="t-quote" class="text-lg sm:text-xl font-semibold text-navyDeep mb-5 leading-relaxed">
+          The best decision I have made. Terima kasih tuan Khamarul Azhar Hashim atas penjelasan terperinci. Sangat sangat membuka minda.
+        </p>
+        <div id="t-name" class="text-barakahGreen font-extrabold text-base">Liza Hanim</div>
+        <div id="t-role" class="text-slate-500 text-sm">Penyanyi dan Pelakon</div>
+      </div>
+    </div>
+
+    <!-- Carousel Dots -->
+    <div id="t-dots" class="flex justify-center gap-2.5 mt-6"></div>
+  </section>
+
+  <!-- Awards & Final CTA -->
+  <div id="hubungi" class="max-w-6xl mx-auto px-5 sm:px-6 pb-16">
+    <!-- Awards Strip -->
+    <div class="bg-navyDeep text-white rounded-2xl p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center mb-10">
+      <div>
+        <div class="text-kausarYellow font-bold text-xs mb-1">The BrandLaureate 2025</div>
+        <div class="text-slate-300 text-[11px]">Most Preferred Brand — Islamic Inheritance &amp; Legacy Advisory</div>
+      </div>
+      <div>
+        <div class="text-kausarYellow font-bold text-xs mb-1">The BrandLaureate 2024</div>
+        <div class="text-slate-300 text-[11px]">Brand of the Year — Islamic Estate Planning &amp; Wealth Distribution</div>
+      </div>
+      <div>
+        <div class="text-kausarYellow font-bold text-xs mb-1">International Finance Award</div>
+        <div class="text-slate-300 text-[11px]">Award Winner 2024</div>
+      </div>
+      <div>
+        <div class="text-kausarYellow font-bold text-xs mb-1">PUMAS Award 2022</div>
+        <div class="text-slate-300 text-[11px]">Extraordinary Business Recognition Award</div>
+      </div>
+    </div>
+
+    <!-- CTA Banner -->
+    <section class="bg-gradient-to-br from-navyDeep to-amanah text-white rounded-3xl px-6 py-14 sm:py-16 text-center shadow-xl">
+      <div class="text-kausarYellow font-bold text-xs sm:text-sm tracking-widest uppercase mb-3">
+        Rancang Kerana Sayang
+      </div>
+      <h2 class="text-2xl sm:text-4xl font-extrabold max-w-xl mx-auto mb-4 leading-tight">
+        Ketenangan Anda, Tanggungjawab Saya
+      </h2>
+      <p class="text-slate-200 text-sm sm:text-base max-w-xl mx-auto mb-8">
+        Apabila anda merancang dengan kasih sayang dan keikhlasan, anda meninggalkan lebih daripada sekadar harta—anda meninggalkan kebahagiaan dan ketenangan untuk mereka yang anda cintai.
+      </p>
+      <a href="https://wa.me/6019927163233?text=Hai%20Mohamad%20Keris%2C%20saya%20berminat%20untuk%20tahu%20lebih%20lanjut." target="_blank" rel="noopener noreferrer"
+         class="inline-block bg-barakahGreen hover:bg-barakahHover text-white font-bold text-sm px-8 py-3.5 rounded-full transition shadow-lg shadow-barakahGreen/30">
+        Hubungi Saya Sekarang
+      </a>
+      <div class="mt-6 text-xs text-slate-300">
+        <a href="facebook.com/mypage" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- Official Footer -->
+  <footer class="text-center text-xs text-slate-500 px-5 pb-12 leading-relaxed">
+    <strong class="text-navyDeep">Kausar Group</strong><br>
+    B-G-29, Dataran Cascades, No. 14A, Jalan PJU 5/1, Kota Damansara PJU 5, 47810 Petaling Jaya, Selangor<br>
+    Tel: 603 7621 7242 · Wasiyyah's Most Awarded Strategic Partner
+  </footer>
+
+  <!-- Interactive Scripts (Mobile Menu + Services Paged Carousel + Testimonials Carousel) -->
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Services Paged Carousel Data (10 Services)
+    const servicesData = [
+      {
+        title: 'Rancang Pewarisan Harta',
+        desc: 'Membantu anda merancang pewarisan harta secara menyeluruh dan patuh Syariah serta perundangan bagi memenuhi hasrat anda, menjaga kebajikan keluarga serta mengurangkan risiko harta pusaka beku.',
+        img: 'https://assets.kausargroup.my/template-assets/rancang-pewarisan-harta.png',
+        fallback: 'https://placehold.co/700x438/061A6E/FFFFFF?text=Rancang+Pewarisan+Harta'
+      },
+      {
+        title: 'Pewarisan Perniagaan',
+        desc: 'Merancang kesinambungan pemilikan dan pengurusan perniagaan selepas kematian pemilik bagi memelihara kelangsungan perniagaan serta kepentingan keluarga dan pihak berkepentingan.',
+        img: 'https://assets.kausargroup.my/template-assets/pewarisan-perniagaan.png',
+        fallback: 'https://placehold.co/700x438/0033C4/FFFFFF?text=Pewarisan+Perniagaan'
+      },
+      {
+        title: 'Pewarisan Bergenerasi',
+        desc: 'Merancang pemeliharaan kekayaan keluarga secara berstruktur agar harta, manfaat dan nilai legasi dapat diwarisi serta dinikmati merentasi generasi.',
+        img: 'https://assets.kausargroup.my/template-assets/pewarisan-perniagaan.png',
+        fallback: 'https://placehold.co/700x438/050C40/FFFFFF?text=Pewarisan+Bergenerasi'
+      },
+      {
+        title: 'Hibah & Wasiat',
+        desc: 'Membantu anda memahami fungsi hibah dan wasiat serta memilih instrumen pewarisan yang bersesuaian dengan hasrat, keperluan dan kedudukan harta anda.',
+        img: 'https://assets.kausargroup.my/template-assets/hibah-dan-wasiat.png',
+        fallback: 'https://placehold.co/700x438/00B12B/FFFFFF?text=Hibah+%26+Wasiat'
+      },
+      {
+        title: 'Hibah Hartanah',
+        desc: 'Membantu anda merancang pemberian rumah, tanah dan hartanah lain kepada penerima pilihan melalui dokumentasi hibah yang memenuhi rukun dan syarak serta perundangan sivil.',
+        img: 'https://assets.kausargroup.my/template-assets/hibah-hartanah.png',
+        fallback: 'https://placehold.co/700x438/061A6E/F5C400?text=Hibah+Hartanah'
+      },
+      {
+        title: 'Khairat Pusaka',
+        desc: 'Menyediakan perancangan awal bagi keperluan kepakaran dan peruntukan kewangan untuk pengurusan harta pusaka, sekali gus membantu meringankan beban waris selepas kematian.',
+        img: 'https://assets.kausargroup.my/template-assets/khairat-pusaka.png',
+        fallback: 'https://placehold.co/700x438/050C40/FFFFFF?text=Khairat+Pusaka'
+      },
+      {
+        title: 'Pengurusan Pusaka',
+        desc: 'Membimbing dan membantu waris melalui proses perundangan pengurusan harta pusaka sehingga perolehan kuasa mentadbir dan perintah pembahagian yang berkaitan.',
+        img: 'https://assets.kausargroup.my/template-assets/pengurusan-pusaka.png',
+        fallback: 'https://placehold.co/700x438/0033C4/FFFFFF?text=Pengurusan+Pusaka'
+      },
+      {
+        title: 'Taklimat Pewarisan Harta Islam',
+        desc: 'Menyediakan sesi perkongsian ilmu secara fizikal atau maya kepada organisasi dan komuniti bagi meningkatkan kefahaman tentang perancangan pewarisan serta pengurusan harta pusaka Islam.',
+        img: 'https://assets.kausargroup.my/template-assets/taklimat-pewarisan-harta-islam.png',
+        fallback: 'https://placehold.co/700x438/061A6E/FFFFFF?text=Taklimat+Pewarisan'
+      },
+      {
+        title: 'Peluang Kerjaya',
+        desc: 'Membuka peluang membina kerjaya sebagai Perunding Pewarisan Harta Islam dengan sokongan latihan profesional, pembangunan keusahawanan dan solusi pewarisan patuh Syariah.',
+        img: 'https://assets.kausargroup.my/template-assets/peluang-kerjaya.png',
+        fallback: 'https://placehold.co/700x438/00B12B/FFFFFF?text=Peluang+Kerjaya'
+      },
+      {
+        title: 'Peluang Kolaborasi',
+        desc: 'Membuka ruang kerjasama kepada individu dan organisasi untuk membantu masyarakat merancang pewarisan harta melalui kaedah rujukan tanpa perlu menjadi perunding pewarisan berdaftar.',
+        img: 'https://assets.kausargroup.my/template-assets/peluang-kolaborasi.png',
+        fallback: 'https://placehold.co/700x438/050C40/F5C400?text=Peluang+Kolaborasi'
+      }
+    ];
+
+    const srvGrid = document.getElementById('srv-grid');
+    const srvDots = document.getElementById('srv-dots');
+    const srvPrev = document.getElementById('srv-prev');
+    const srvNext = document.getElementById('srv-next');
+    const srvIndicator = document.getElementById('srv-page-indicator');
+
+    let srvPage = 0;
+
+    function getPerPage() {
+      if (window.innerWidth >= 1024) return 3;
+      if (window.innerWidth >= 768) return 2;
+      return 1;
+    }
+
+    function renderServices() {
+      const perPage = getPerPage();
+      const totalPages = Math.ceil(servicesData.length / perPage);
+      if (srvPage >= totalPages) srvPage = totalPages - 1;
+      if (srvPage < 0) srvPage = 0;
+
+      const start = srvPage * perPage;
+      const slice = servicesData.slice(start, start + perPage);
+
+      srvGrid.innerHTML = slice.map((item, idx) => `
+        <article class="group bg-bgLight rounded-2xl overflow-hidden flex flex-col border border-slate-200/70 hover:border-amanah/30 hover:shadow-lg transition duration-300">
+          <div class="relative aspect-[16/10] w-full overflow-hidden bg-navyDeep/5">
+            <img src="${item.img}"
+                 onerror="this.onerror=null;this.src='${item.fallback}'"
+                 alt="${item.title}"
+                 class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500">
+            <span class="absolute top-3 left-3 bg-navyDeep/85 backdrop-blur-sm text-kausarYellow text-[11px] font-bold px-2.5 py-1 rounded-full">
+              ${String(start + idx + 1).padStart(2, '0')}
+            </span>
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <h3 class="font-bold text-lg text-navyDeep mb-2 leading-snug">${item.title}</h3>
+            <p class="text-sm text-slate-600 leading-relaxed flex-1">${item.desc}</p>
+          </div>
+        </article>
+      `).join('');
+
+      srvIndicator.textContent = `${srvPage + 1} / ${totalPages}`;
+      srvPrev.disabled = srvPage === 0;
+      srvNext.disabled = srvPage >= totalPages - 1;
+
+      srvDots.innerHTML = '';
+      for (let i = 0; i < totalPages; i++) {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.setAttribute('aria-label', 'Halaman perkhidmatan ' + (i + 1));
+        dot.className = i === srvPage
+          ? 'h-2.5 w-7 rounded-full bg-amanah transition-all'
+          : 'h-2.5 w-2.5 rounded-full bg-slate-300 hover:bg-slate-400 transition-all';
+        dot.addEventListener('click', () => {
+          srvPage = i;
+          renderServices();
+        });
+        srvDots.appendChild(dot);
+      }
+    }
+
+    srvPrev.addEventListener('click', () => {
+      if (srvPage > 0) {
+        srvPage--;
+        renderServices();
+      }
+    });
+
+    srvNext.addEventListener('click', () => {
+      const totalPages = Math.ceil(servicesData.length / getPerPage());
+      if (srvPage < totalPages - 1) {
+        srvPage++;
+        renderServices();
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      renderServices();
+    });
+
+    // Initial render
+    renderServices();
+
+    // Mock testimonials data (mirrors Google Sheet Testimonials tab)
+    const testimonials = [
+      {
+        name: 'Liza Hanim',
+        role: 'Penyanyi dan Pelakon',
+        quote: 'The best decision I have made. Terima kasih tuan Khamarul Azhar Hashim atas penjelasan terperinci. Sangat sangat membuka minda.',
+        photo: 'https://placehold.co/400x450/061A6E/FFFFFF?text=Liza+Hanim'
+      },
+      {
+        name: 'Ahmad Faizal',
+        role: 'Usahawan & Pengarah Syarikat',
+        quote: 'Proses F.A.S.T sangat tersusun dan mudah difahami. Kini aset perniagaan dan keluarga saya lebih terjamin mengikut syarak.',
+        photo: 'https://placehold.co/400x450/0033C4/FFFFFF?text=Ahmad+Faizal'
+      }
+    ];
+
+    const dotsContainer = document.getElementById('t-dots');
+    if (dotsContainer) {
+      testimonials.forEach((item, index) => {
+        const btn = document.createElement('button');
+        btn.setAttribute('aria-label', 'Lihat testimoni ' + (index + 1));
+        btn.className = index === 0
+          ? 'h-2.5 w-6 rounded-full bg-barakahGreen transition-all'
+          : 'h-2.5 w-2.5 rounded-full bg-slate-300 hover:bg-slate-400 transition-all';
+
+        btn.addEventListener('click', () => {
+          document.getElementById('t-photo').src = item.photo;
+          document.getElementById('t-photo').alt = item.name;
+          document.getElementById('t-quote').textContent = item.quote;
+          document.getElementById('t-name').textContent = item.name;
+          document.getElementById('t-role').textContent = item.role;
+
+          Array.from(dotsContainer.children).forEach((dot, i) => {
+            dot.className = i === index
+              ? 'h-2.5 w-6 rounded-full bg-barakahGreen transition-all'
+              : 'h-2.5 w-2.5 rounded-full bg-slate-300 hover:bg-slate-400 transition-all';
+          });
+        });
+        dotsContainer.appendChild(btn);
+      });
+    }
+  </script>
+</body>
+</html>
